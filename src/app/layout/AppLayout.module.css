@@ -1,0 +1,105 @@
+.layout {
+  display: grid;
+  grid-template-columns: 232px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-6) var(--space-4);
+  border-right: 1px solid var(--color-border);
+  background: var(--color-sidebar);
+  color: var(--color-sidebar-text);
+}
+
+.brand {
+  padding: 0 var(--space-3);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-sidebar-strong);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.link {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:focus-visible {
+  outline-color: var(--color-focus);
+}
+
+.link:hover {
+  background: var(--color-sidebar-hover);
+}
+
+/* Active menu item: filled, no edge stripe */
+.active {
+  background: var(--color-sidebar-active);
+  font-weight: 600;
+  color: var(--color-sidebar-active-text);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  min-height: 56px;
+  padding: var(--space-2) var(--space-8);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.content {
+  width: 100%;
+  max-width: 1120px;
+  padding: var(--space-8);
+}
+
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr; /* nav bar takes only its own height */
+  }
+
+  .sidebar {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    overflow-x: auto;
+    scrollbar-width: none; /* still scrollable by swipe, no visible bar */
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .nav {
+    flex-direction: row;
+  }
+
+  .link {
+    white-space: nowrap;
+  }
+
+  .header,
+  .content {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+}

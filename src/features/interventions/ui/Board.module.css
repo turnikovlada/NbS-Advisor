@@ -1,0 +1,274 @@
+/* ---------- Shared small controls (board toolbar, create form, card) ---------- */
+.field,
+.filter,
+.menuField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filter {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.control {
+  height: 36px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--color-control-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 14px;
+}
+
+/* ---------- Page header: title left, filter right ---------- */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.pageTitle {
+  margin: 0;
+}
+
+/* ---------- Board ---------- */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.column {
+  min-height: 240px;
+  padding: var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--color-sunken);
+}
+
+/* Drop target while a card is dragged over the column */
+.over {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.columnTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.count {
+  min-width: 24px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 22px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.empty {
+  margin: 0;
+  padding: var(--space-6) var(--space-2);
+  color: var(--color-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ---------- Card ---------- */
+.card {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  cursor: grab;
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.saving {
+  opacity: 0.55;
+}
+
+.cardHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+}
+
+.cardTitle {
+  margin: var(--space-1) 0 0;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cardMeta,
+.cardDue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.high,
+.overdue {
+  color: var(--color-danger);
+  font-weight: 600;
+}
+
+/* "More actions" menu: quiet until opened */
+.menu {
+  position: relative;
+}
+
+.menuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  color: var(--color-muted);
+  cursor: pointer;
+  list-style: none;
+}
+
+.menuButton::-webkit-details-marker {
+  display: none;
+}
+
+.menuButton:hover,
+.menu[open] .menuButton {
+  background: var(--color-sunken);
+  color: var(--color-text);
+}
+
+.menuList {
+  position: absolute;
+  right: 0;
+  z-index: 10;
+  min-width: 180px;
+  margin-top: var(--space-1);
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-popover);
+}
+
+.menuField {
+  margin-bottom: var(--space-2);
+}
+
+.menuItem {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-danger);
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  background: var(--color-danger-bg);
+}
+
+/* ---------- "+ Propose intervention" in the Proposed column ---------- */
+.addButton {
+  width: 100%;
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-muted);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.addForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.fieldRow .control {
+  width: 100%;
+  min-width: 0;
+}
+
+.formActions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* ---------- Phone: columns scroll sideways, one per screen ---------- */
+@media (max-width: 760px) {
+  .board {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 85%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: var(--space-2);
+  }
+
+  .column {
+    scroll-snap-align: start;
+  }
+}

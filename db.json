@@ -1,0 +1,329 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aigerim Saparova",
+      "email": "aigerim@example.com",
+      "role": "Project Manager"
+    },
+    {
+      "id": 2,
+      "name": "Dmitry Volkov",
+      "email": "dmitry@example.com",
+      "role": "Frontend Developer"
+    },
+    {
+      "id": 3,
+      "name": "Yerzhan Kassymov",
+      "email": "yerzhan@example.com",
+      "role": "Backend Developer"
+    },
+    {
+      "id": 4,
+      "name": "Anna Smirnova",
+      "email": "anna@example.com",
+      "role": "QA Engineer"
+    },
+    {
+      "id": 5,
+      "name": "Madina Akhmetova",
+      "email": "madina@example.com",
+      "role": "UI Designer"
+    }
+  ],
+  "districts": [
+    {
+      "id": 1,
+      "name": "Almaty district",
+      "heatIndex": 34.5,
+      "floodRisk": 0.62,
+      "airQualityIndex": 128,
+      "greenCoverPct": 11,
+      "citizenReports": 47
+    },
+    {
+      "id": 2,
+      "name": "Baikonyr district",
+      "heatIndex": 33.1,
+      "floodRisk": 0.48,
+      "airQualityIndex": 112,
+      "greenCoverPct": 14,
+      "citizenReports": 31
+    },
+    {
+      "id": 3,
+      "name": "Yesil district",
+      "heatIndex": 31.8,
+      "floodRisk": 0.71,
+      "airQualityIndex": 74,
+      "greenCoverPct": 22,
+      "citizenReports": 19
+    },
+    {
+      "id": 4,
+      "name": "Saryarka district",
+      "heatIndex": 35.2,
+      "floodRisk": 0.35,
+      "airQualityIndex": 141,
+      "greenCoverPct": 9,
+      "citizenReports": 58
+    },
+    {
+      "id": 5,
+      "name": "Nura district",
+      "heatIndex": 32.4,
+      "floodRisk": 0.55,
+      "airQualityIndex": 86,
+      "greenCoverPct": 18,
+      "citizenReports": 12
+    }
+  ],
+  "interventions": [
+    {
+      "id": 1,
+      "title": "Street trees on Abay Avenue",
+      "description": "Two rows of elm and birch along 1.2 km",
+      "type": "tree_planting",
+      "status": "approved",
+      "priority": "high",
+      "districtId": 4,
+      "cost": 38,
+      "dueDate": "2026-11-20",
+      "assigneeId": 5,
+      "createdAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Green roof on School No. 54",
+      "description": "Extensive sedum roof, 1,800 m²",
+      "type": "green_roof",
+      "status": "approved",
+      "priority": "medium",
+      "districtId": 1,
+      "cost": 52,
+      "dueDate": "2026-11-25",
+      "assigneeId": 2,
+      "createdAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Rain garden at Turan bus stop",
+      "description": "Planted depression collecting road runoff",
+      "type": "rain_garden",
+      "status": "under_review",
+      "priority": "medium",
+      "districtId": 3,
+      "cost": 9,
+      "dueDate": "2026-12-15",
+      "assigneeId": 2,
+      "createdAt": "2026-11-05T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Pocket park on Kenesary Street",
+      "description": "Vacant lot turned into a 0.3 ha park",
+      "type": "pocket_park",
+      "status": "approved",
+      "priority": "high",
+      "districtId": 1,
+      "cost": 27,
+      "dueDate": "2026-11-28",
+      "assigneeId": 5,
+      "createdAt": "2026-11-06T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Bioswale along Kabanbay Batyr",
+      "description": "Vegetated channel, 600 m",
+      "type": "bioswale",
+      "status": "proposed",
+      "priority": "high",
+      "districtId": 3,
+      "cost": 31,
+      "dueDate": "2026-12-20",
+      "assigneeId": 3,
+      "createdAt": "2026-11-08T10:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Permeable parking at Khan Shatyr",
+      "description": "Porous pavers for 240 parking spaces",
+      "type": "permeable_pavement",
+      "status": "under_review",
+      "priority": "low",
+      "districtId": 3,
+      "cost": 44,
+      "dueDate": "2026-12-18",
+      "assigneeId": 3,
+      "createdAt": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Courtyard tree planting, block 12",
+      "description": "120 trees in residential courtyards",
+      "type": "tree_planting",
+      "status": "proposed",
+      "priority": "medium",
+      "districtId": 2,
+      "cost": 15,
+      "dueDate": "2026-12-22",
+      "assigneeId": 2,
+      "createdAt": "2026-11-12T10:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Rain gardens near Esil embankment",
+      "description": "Series of six rain gardens",
+      "type": "rain_garden",
+      "status": "proposed",
+      "priority": "high",
+      "districtId": 5,
+      "cost": 18,
+      "dueDate": "2026-12-09",
+      "assigneeId": 4,
+      "createdAt": "2026-11-15T10:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Green roof on City Hospital No. 2",
+      "description": "Intensive roof garden for patients",
+      "type": "green_roof",
+      "status": "under_review",
+      "priority": "high",
+      "districtId": 4,
+      "cost": 63,
+      "dueDate": "2026-12-10",
+      "assigneeId": 3,
+      "createdAt": "2026-11-18T10:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Pocket park at Sarayshyk",
+      "description": "Shade trees and seating, 0.2 ha",
+      "type": "pocket_park",
+      "status": "proposed",
+      "priority": "low",
+      "districtId": 2,
+      "cost": 21,
+      "dueDate": "2026-12-19",
+      "assigneeId": 1,
+      "createdAt": "2026-11-20T10:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Permeable sidewalks, Nura centre",
+      "description": "Replace 2 km of asphalt sidewalks",
+      "type": "permeable_pavement",
+      "status": "approved",
+      "priority": "low",
+      "districtId": 5,
+      "cost": 36,
+      "dueDate": "2026-12-01",
+      "assigneeId": 5,
+      "createdAt": "2026-11-22T10:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Bioswale on Turkestan Street",
+      "description": "Roadside swale with native grasses",
+      "type": "bioswale",
+      "status": "proposed",
+      "priority": "medium",
+      "districtId": 2,
+      "cost": 24,
+      "dueDate": "2026-12-30",
+      "assigneeId": 4,
+      "createdAt": "2026-11-25T10:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "message": "Intervention \"Street trees on Abay Avenue\" was approved",
+      "read": true,
+      "createdAt": "2026-11-19T15:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "message": "Dmitry Volkov commented on \"Rain garden at Turan bus stop\"",
+      "read": false,
+      "createdAt": "2026-12-08T11:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "message": "New district data for Saryarka: heat index 35.2 °C",
+      "read": false,
+      "createdAt": "2026-11-10T09:05:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "message": "Intervention \"Green roof on City Hospital No. 2\" is overdue",
+      "read": true,
+      "createdAt": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "message": "You were assigned to \"Courtyard tree planting, block 12\"",
+      "read": false,
+      "createdAt": "2026-11-12T10:05:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "message": "Intervention \"Green roof on School No. 54\" was approved",
+      "read": true,
+      "createdAt": "2026-11-24T17:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "userId": 3,
+      "message": "You were assigned to \"Bioswale along Kabanbay Batyr\"",
+      "read": false,
+      "createdAt": "2026-11-08T10:05:00.000Z"
+    },
+    {
+      "id": 8,
+      "userId": 4,
+      "message": "You were assigned to \"Rain gardens near Esil embankment\"",
+      "read": false,
+      "createdAt": "2026-11-15T10:05:00.000Z"
+    }
+  ],
+  "settings": [
+    {
+      "id": 1,
+      "userId": 1,
+      "language": "en",
+      "emailNotifications": true
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "language": "en",
+      "emailNotifications": false
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "language": "ru",
+      "emailNotifications": true
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "language": "en",
+      "emailNotifications": true
+    },
+    {
+      "id": 5,
+      "userId": 5,
+      "language": "ru",
+      "emailNotifications": false
+    }
+  ]
+}
