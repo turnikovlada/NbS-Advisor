@@ -109,7 +109,8 @@ function installObservers() {
   }).observe({ type: 'longtask', buffered: true });
   new PerformanceObserver((list) => {
     for (const entry of list.getEntries()) {
-      if (entry.interactionId) window.__EVENTS__.push({ name: entry.name, duration: entry.duration });
+      if (entry.interactionId)
+        window.__EVENTS__.push({ name: entry.name, duration: entry.duration });
     }
   }).observe({ type: 'event', durationThreshold: 16, buffered: true });
 }
@@ -244,10 +245,23 @@ function medians(runs) {
 }
 
 const api = await start('npx', ['json-server', 'db.json', '--port', '3001'], 'localhost:3001');
-const web = await start('npx', ['vite', 'preview', '--port', '4173', '--strictPort', '--bypass-lock'], '4173');
+const web = await start(
+  'npx',
+  ['vite', 'preview', '--port', '4173', '--strictPort', '--bypass-lock'],
+  '4173',
+);
 const webProfile = await start(
   'npx',
-  ['vite', 'preview', '--outDir', 'dist-profile', '--port', '4174', '--strictPort', '--bypass-lock'],
+  [
+    'vite',
+    'preview',
+    '--outDir',
+    'dist-profile',
+    '--port',
+    '4174',
+    '--strictPort',
+    '--bypass-lock',
+  ],
   '4174',
 );
 
@@ -265,11 +279,15 @@ try {
     gzipKb: round(results.bundle.filter((b) => b.initial).reduce((s, b) => s + b.gzipKb, 0)),
   };
 
-  await login(browser, 'http://localhost:4173');
+  // First visit (no session yet): the login page, the very first screen a user loads
   const lhLogin = [];
-  const lhObservations = [];
   for (let i = 0; i < 3; i += 1) {
     lhLogin.push(await runLighthouse(browser, 'http://localhost:4173/login', 'login'));
+  }
+  // Signed in: the data-heavy page
+  await login(browser, 'http://localhost:4173');
+  const lhObservations = [];
+  for (let i = 0; i < 3; i += 1) {
     lhObservations.push(
       await runLighthouse(browser, 'http://localhost:4173/observations', 'observations'),
     );
@@ -279,16 +297,22 @@ try {
   results.lighthouse = { login: lhMedian(lhLogin), observations: lhMedian(lhObservations) };
   console.log('Lighthouse', results.lighthouse);
 
-  await login(browser, 'http://localhost:4174');
-  const runs = [];
-  for (let i = 0; i < RUNS; i += 1) {
-    runs.push(await scenarioRun(browser, 'http://localhost:4174', i));
-    console.log(`run ${i + 1}/${RUNS}`, JSON.stringify(runs.at(-1).load));
+  if (args.includes('--lighthouse-only')) {
+    // keep the interaction results of an earlier run, refresh bundle + Lighthouse only
+    const previous = JSON.parse(readFileSync(join(OUT, 'results.json'), 'utf8'));
+    writeFileSync(join(OUT, 'results.json'), JSON.stringify({ ...previous, ...results }, null, 2));
+  } else {
+    await login(browser, 'http://localhost:4174');
+    const runs = [];
+    for (let i = 0; i < RUNS; i += 1) {
+      runs.push(await scenarioRun(browser, 'http://localhost:4174', i));
+      console.log(`run ${i + 1}/${RUNS}`, JSON.stringify(runs.at(-1).load));
+    }
+    results.scenarios = medians(runs);
+    results.rawRuns = runs;
+    writeFileSync(join(OUT, 'results.json'), JSON.stringify(results, null, 2));
+    console.log(JSON.stringify(results.scenarios, null, 2));
   }
-  results.scenarios = medians(runs);
-  results.rawRuns = runs;
-  writeFileSync(join(OUT, 'results.json'), JSON.stringify(results, null, 2));
-  console.log(JSON.stringify(results.scenarios, null, 2));
 } finally {
   await browser.close();
   for (const child of [api, web, webProfile]) process.kill(-child.pid);

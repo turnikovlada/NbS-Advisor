@@ -33,6 +33,18 @@ from a mock REST API with loading, success and error states.
 | `interventions` | 12 NbS measures: `type` (green_roof, rain_garden, tree_planting, bioswale, pocket_park, permeable_pavement), `districtId`, `cost` (mln ₸), `dueDate` (decision deadline), `status`, `priority` |
 | `users`, `notifications`, `settings` | Accounts, notification feed and preferences |
 
+## Assignment 2: performance
+
+The **Urban data** page (`/observations`) shows 5,000 records and is the subject of
+Assignment 2 (profiling and optimization). Tags: `v1-initial` (baseline) and `v2-optimized`.
+Results, method and the before/after table: [docs/performance-report.md](docs/performance-report.md).
+
+```bash
+npm run analyze        # dist/stats.html: what is inside every chunk
+npm run build:profile  # production build with React Profiler timings
+npm run perf -- --label optimized   # repeatable measurements (see the report)
+```
+
 ## Tech stack
 
 - Vite + React 18 + TypeScript (`strict`)

@@ -1,16 +1,27 @@
+import { Suspense } from 'react';
 import { NavLink, Outlet } from 'react-router-dom';
 import { UserMenuContainer } from '@/features/auth';
 import { NotificationBadgeContainer } from '@/features/notifications';
+import { Spinner } from '@/shared/ui';
+import {
+  DashboardPage,
+  InterventionsPage,
+  NotificationsPage,
+  ObservationsPage,
+  PrioritizationPage,
+  ProfilePage,
+  SettingsPage,
+} from '@/app/lazyPages';
 import styles from './AppLayout.module.css';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Dashboard' },
-  { to: '/interventions', label: 'Interventions' },
-  { to: '/prioritization', label: 'Prioritization' },
-  { to: '/observations', label: 'Urban data' },
-  { to: '/notifications', label: 'Notifications' },
-  { to: '/profile', label: 'Profile' },
-  { to: '/settings', label: 'Settings' },
+  { to: '/', label: 'Dashboard', preload: DashboardPage.preload },
+  { to: '/interventions', label: 'Interventions', preload: InterventionsPage.preload },
+  { to: '/prioritization', label: 'Prioritization', preload: PrioritizationPage.preload },
+  { to: '/observations', label: 'Urban data', preload: ObservationsPage.preload },
+  { to: '/notifications', label: 'Notifications', preload: NotificationsPage.preload },
+  { to: '/profile', label: 'Profile', preload: ProfilePage.preload },
+  { to: '/settings', label: 'Settings', preload: SettingsPage.preload },
 ];
 
 function linkClass({ isActive }: { isActive: boolean }): string {
@@ -25,7 +36,15 @@ export function AppLayout() {
         <div className={styles.brand}>NbS Advisor</div>
         <nav className={styles.nav} aria-label="Main">
           {NAV_ITEMS.map((item) => (
-            <NavLink key={item.to} to={item.to} end={item.to === '/'} className={linkClass}>
+            <NavLink
+              key={item.to}
+              to={item.to}
+              end={item.to === '/'}
+              className={linkClass}
+              // start downloading the page chunk before the click
+              onMouseEnter={item.preload}
+              onFocus={item.preload}
+            >
               {item.label}
             </NavLink>
           ))}
@@ -37,7 +56,9 @@ export function AppLayout() {
           <UserMenuContainer />
         </header>
         <main className={styles.content}>
-          <Outlet />
+          <Suspense fallback={<Spinner label="Loading page…" />}>
+            <Outlet />
+          </Suspense>
         </main>
       </div>
     </div>

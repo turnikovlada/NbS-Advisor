@@ -22,8 +22,20 @@ const SOURCES = {
   heat_sensor: { unit: '°C', base: (d) => d.heatIndex, spread: 4, digits: 1, prefix: 'HS' },
   flood_gauge: { unit: 'risk', base: (d) => d.floodRisk, spread: 0.25, digits: 2, prefix: 'FG' },
   air_station: { unit: 'AQI', base: (d) => d.airQualityIndex, spread: 40, digits: 0, prefix: 'AQ' },
-  ndvi_satellite: { unit: '% green', base: (d) => d.greenCoverPct, spread: 8, digits: 1, prefix: 'SAT' },
-  citizen_report: { unit: 'reports', base: (d) => d.citizenReports / 10, spread: 3, digits: 0, prefix: 'CR' },
+  ndvi_satellite: {
+    unit: '% green',
+    base: (d) => d.greenCoverPct,
+    spread: 8,
+    digits: 1,
+    prefix: 'SAT',
+  },
+  citizen_report: {
+    unit: 'reports',
+    base: (d) => d.citizenReports / 10,
+    spread: 3,
+    digits: 0,
+    prefix: 'CR',
+  },
 };
 const SOURCE_KEYS = Object.keys(SOURCES);
 const QUALITY = ['valid', 'valid', 'valid', 'valid', 'valid', 'valid', 'suspect', 'missing'];

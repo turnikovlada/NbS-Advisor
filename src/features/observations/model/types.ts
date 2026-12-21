@@ -20,6 +20,8 @@ export type Observation = {
 export type ObservationRowData = Observation & {
   districtName: string;
   need: number; // 0–100, how serious the problem this reading shows is
+  timestamp: number; // recordedAt parsed once, for sorting
+  searchText: string; // lower-case text the search box matches, built once
 };
 
 export type SortKey = 'recordedAt' | 'districtName' | 'source' | 'value' | 'need';

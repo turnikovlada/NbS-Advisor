@@ -3,6 +3,10 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "sideEffects": [
+    "**/*.css",
+    "src/main.tsx"
+  ],
   "engines": {
     "node": ">=18"
   },
@@ -27,6 +31,7 @@
     "react-dom": "^18.3.1",
     "react-redux": "^9.3.1",
     "react-router-dom": "^7.18.7",
+    "react-window": "^2.5.7",
     "recharts": "^3.11.3"
   },
   "devDependencies": {

@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import type { SortKey, SortState } from '../model/types';
 import styles from './Observations.module.css';
 
@@ -18,7 +19,10 @@ type ObservationTableHeaderProps = {
   onSort: (key: SortKey) => void;
 };
 
-export function ObservationTableHeader({ sort, onSort }: ObservationTableHeaderProps) {
+export const ObservationTableHeader = memo(function ObservationTableHeader({
+  sort,
+  onSort,
+}: ObservationTableHeaderProps) {
   return (
     <div className={styles.headerRow} role="row">
       {COLUMNS.map((column, index) =>
@@ -41,4 +45,4 @@ export function ObservationTableHeader({ sort, onSort }: ObservationTableHeaderP
       )}
     </div>
   );
-}
+});

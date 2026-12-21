@@ -1,0 +1,560 @@
+{
+  "label": "optimized",
+  "date": "2026-12-21T21:17:22.697Z",
+  "runs": 5,
+  "cpuThrottle": 1,
+  "bundle": [
+    {
+      "file": "DashboardPage-BoOZd39k.js",
+      "kb": 371.7,
+      "gzipKb": 102.9,
+      "initial": false
+    },
+    {
+      "file": "vendor-react-DElC5SPY.js",
+      "kb": 225.8,
+      "gzipKb": 72.6,
+      "initial": true
+    },
+    {
+      "file": "vendor-redux-CFFu14G2.js",
+      "kb": 35.8,
+      "gzipKb": 12.7,
+      "initial": true
+    },
+    {
+      "file": "ObservationsPage-Ckwy1sKI.js",
+      "kb": 26.4,
+      "gzipKb": 9.2,
+      "initial": false
+    },
+    {
+      "file": "index-Buj19Duo.js",
+      "kb": 17.5,
+      "gzipKb": 6.1,
+      "initial": true
+    },
+    {
+      "file": "InterventionsPage-DYS-S-pT.js",
+      "kb": 8.4,
+      "gzipKb": 2.9,
+      "initial": false
+    },
+    {
+      "file": "index-B-4nbl8X.css",
+      "kb": 6.9,
+      "gzipKb": 2,
+      "initial": true
+    },
+    {
+      "file": "InterventionsPage-DU25wVu4.css",
+      "kb": 4,
+      "gzipKb": 1.1,
+      "initial": false
+    },
+    {
+      "file": "SettingsPage-CdeFX6W1.js",
+      "kb": 3.3,
+      "gzipKb": 1.4,
+      "initial": false
+    },
+    {
+      "file": "PrioritizationPage--K5KPIki.js",
+      "kb": 2.9,
+      "gzipKb": 1.2,
+      "initial": false
+    },
+    {
+      "file": "ObservationsPage-DLKAZBf9.css",
+      "kb": 2.7,
+      "gzipKb": 0.8,
+      "initial": false
+    },
+    {
+      "file": "selectors-DzYw6b81.js",
+      "kb": 2.3,
+      "gzipKb": 1,
+      "initial": false
+    },
+    {
+      "file": "PrioritizationPage-DbMg08Ir.css",
+      "kb": 1.9,
+      "gzipKb": 0.7,
+      "initial": false
+    },
+    {
+      "file": "ProfilePage-BFDnxIaN.js",
+      "kb": 1.8,
+      "gzipKb": 0.8,
+      "initial": false
+    },
+    {
+      "file": "NotificationsPage-DGHI-Jar.js",
+      "kb": 1.7,
+      "gzipKb": 0.8,
+      "initial": false
+    },
+    {
+      "file": "ErrorMessage-PEgyaZM_.js",
+      "kb": 1.6,
+      "gzipKb": 0.9,
+      "initial": true
+    },
+    {
+      "file": "DashboardPage-JvWP7Mnv.css",
+      "kb": 1.3,
+      "gzipKb": 0.5,
+      "initial": false
+    },
+    {
+      "file": "interventionsThunks-I334Ig3T.js",
+      "kb": 1.2,
+      "gzipKb": 0.5,
+      "initial": true
+    },
+    {
+      "file": "ErrorMessage-DiCPA-uK.css",
+      "kb": 0.8,
+      "gzipKb": 0.3,
+      "initial": true
+    },
+    {
+      "file": "rolldown-runtime-BLXQ4ufn.js",
+      "kb": 0.8,
+      "gzipKb": 0.4,
+      "initial": true
+    },
+    {
+      "file": "SettingsPage-Bzx_LIZV.css",
+      "kb": 0.6,
+      "gzipKb": 0.3,
+      "initial": false
+    },
+    {
+      "file": "constants-CSYibDlN.js",
+      "kb": 0.5,
+      "gzipKb": 0.3,
+      "initial": false
+    },
+    {
+      "file": "selectors-D5ZAA9F-.js",
+      "kb": 0.5,
+      "gzipKb": 0.3,
+      "initial": false
+    },
+    {
+      "file": "Card-itEd28It.js",
+      "kb": 0.3,
+      "gzipKb": 0.2,
+      "initial": false
+    },
+    {
+      "file": "date-1jN_xnm5.js",
+      "kb": 0.3,
+      "gzipKb": 0.2,
+      "initial": false
+    },
+    {
+      "file": "Card-BlofJ9_h.css",
+      "kb": 0.2,
+      "gzipKb": 0.2,
+      "initial": false
+    },
+    {
+      "file": "ProfilePage-BRDrUJ7l.css",
+      "kb": 0.2,
+      "gzipKb": 0.1,
+      "initial": false
+    },
+    {
+      "file": "interventionUtils-C2KRzsvU.js",
+      "kb": 0.1,
+      "gzipKb": 0.1,
+      "initial": false
+    }
+  ],
+  "bundleInitial": {
+    "kb": 290.4,
+    "gzipKb": 95.5
+  },
+  "lighthouse": {
+    "login": {
+      "score": 100,
+      "fcpMs": 385,
+      "lcpMs": 385,
+      "tbtMs": 0,
+      "speedIndexMs": 385,
+      "totalKb": 139.5,
+      "mainThreadMs": 91,
+      "bootupMs": 15,
+      "unusedJsKb": 41.5
+    },
+    "observations": {
+      "score": 100,
+      "fcpMs": 383,
+      "lcpMs": 816,
+      "tbtMs": 0,
+      "speedIndexMs": 383,
+      "totalKb": 264.2,
+      "mainThreadMs": 217,
+      "bootupMs": 84,
+      "unusedJsKb": 31.4
+    }
+  },
+  "scenarios": {
+    "load": {
+      "tableReadyMs": 154.5,
+      "mountMs": 8.2,
+      "domNodes": 301,
+      "rowRenders": 38,
+      "longTaskMs": 0,
+      "heapMb": 5.2
+    },
+    "idle": {
+      "commits": 5,
+      "renderMs": 0.5,
+      "maxCommitMs": 0.1,
+      "rowRenders": 0,
+      "maxInteractionMs": 0,
+      "longTaskMs": 0
+    },
+    "typing": {
+      "commits": 14,
+      "renderMs": 13.4,
+      "maxCommitMs": 3.4,
+      "rowRenders": 19,
+      "maxInteractionMs": 24,
+      "longTaskMs": 0
+    },
+    "sort": {
+      "commits": 2,
+      "renderMs": 2.5,
+      "maxCommitMs": 2.5,
+      "rowRenders": 19,
+      "maxInteractionMs": 0,
+      "longTaskMs": 0
+    },
+    "select": {
+      "commits": 2,
+      "renderMs": 0.5,
+      "maxCommitMs": 0.5,
+      "rowRenders": 1,
+      "maxInteractionMs": 0,
+      "longTaskMs": 0
+    },
+    "pin": {
+      "commits": 2,
+      "renderMs": 0.5,
+      "maxCommitMs": 0.5,
+      "rowRenders": 1,
+      "maxInteractionMs": 16,
+      "longTaskMs": 0
+    },
+    "scroll": {
+      "commits": 22,
+      "renderMs": 13.5,
+      "maxCommitMs": 1.3,
+      "rowRenders": 294,
+      "maxInteractionMs": 0,
+      "longTaskMs": 0,
+      "heapMb": 5.7
+    }
+  },
+  "rawRuns": [
+    {
+      "load": {
+        "tableReadyMs": 191.5,
+        "mountMs": 11.900000000023283,
+        "domNodes": 301,
+        "rowRenders": 38,
+        "longTaskMs": 0,
+        "heapMb": 5.3
+      },
+      "idle": {
+        "commits": 5,
+        "renderMs": 0.40000000002328306,
+        "maxCommitMs": 0.10000000009313226,
+        "rowRenders": 0,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "typing": {
+        "commits": 14,
+        "renderMs": 14.29999999993015,
+        "maxCommitMs": 3.8999999999068677,
+        "rowRenders": 19,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "sort": {
+        "commits": 2,
+        "renderMs": 3.6000000000931323,
+        "maxCommitMs": 3.5,
+        "rowRenders": 19,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "select": {
+        "commits": 2,
+        "renderMs": 0.6000000000931323,
+        "maxCommitMs": 0.5,
+        "rowRenders": 1,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "pin": {
+        "commits": 2,
+        "renderMs": 0.5,
+        "maxCommitMs": 0.5,
+        "rowRenders": 1,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "scroll": {
+        "commits": 23,
+        "renderMs": 13.50000000023283,
+        "maxCommitMs": 0.9000000000232831,
+        "rowRenders": 294,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0,
+        "heapMb": 5.7
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 143.29999999993015,
+        "mountMs": 7.299999999930151,
+        "domNodes": 301,
+        "rowRenders": 38,
+        "longTaskMs": 0,
+        "heapMb": 5.2
+      },
+      "idle": {
+        "commits": 5,
+        "renderMs": 0.5999999998603016,
+        "maxCommitMs": 0.19999999995343387,
+        "rowRenders": 0,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "typing": {
+        "commits": 14,
+        "renderMs": 12.099999999976717,
+        "maxCommitMs": 3.099999999976717,
+        "rowRenders": 19,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "sort": {
+        "commits": 2,
+        "renderMs": 2.5000000001164153,
+        "maxCommitMs": 2.400000000023283,
+        "rowRenders": 19,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "select": {
+        "commits": 2,
+        "renderMs": 0.5,
+        "maxCommitMs": 0.5,
+        "rowRenders": 1,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "pin": {
+        "commits": 2,
+        "renderMs": 0.9000000000232831,
+        "maxCommitMs": 0.6999999999534339,
+        "rowRenders": 1,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "scroll": {
+        "commits": 22,
+        "renderMs": 25.69999999983702,
+        "maxCommitMs": 2.0000000001164153,
+        "rowRenders": 294,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0,
+        "heapMb": 5.7
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 243.50000000011642,
+        "mountMs": 19.70000000006985,
+        "domNodes": 301,
+        "rowRenders": 19,
+        "longTaskMs": 58,
+        "heapMb": 4.2
+      },
+      "idle": {
+        "commits": 5,
+        "renderMs": 0.30000000004656613,
+        "maxCommitMs": 0.10000000009313226,
+        "rowRenders": 0,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "typing": {
+        "commits": 14,
+        "renderMs": 26.70000000053551,
+        "maxCommitMs": 6.2000000001862645,
+        "rowRenders": 19,
+        "maxInteractionMs": 24,
+        "longTaskMs": 0
+      },
+      "sort": {
+        "commits": 2,
+        "renderMs": 3.400000000023283,
+        "maxCommitMs": 3.300000000046566,
+        "rowRenders": 19,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "select": {
+        "commits": 2,
+        "renderMs": 0.7000000000698492,
+        "maxCommitMs": 0.6000000000931323,
+        "rowRenders": 1,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "pin": {
+        "commits": 2,
+        "renderMs": 0.40000000002328306,
+        "maxCommitMs": 0.40000000002328306,
+        "rowRenders": 1,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "scroll": {
+        "commits": 22,
+        "renderMs": 13.099999999627471,
+        "maxCommitMs": 1.2999999999301508,
+        "rowRenders": 294,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0,
+        "heapMb": 4.8
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 148.80000000004657,
+        "mountMs": 8.20000000006985,
+        "domNodes": 301,
+        "rowRenders": 19,
+        "longTaskMs": 0,
+        "heapMb": 4.2
+      },
+      "idle": {
+        "commits": 5,
+        "renderMs": 0.5000000001164153,
+        "maxCommitMs": 0.10000000009313226,
+        "rowRenders": 0,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "typing": {
+        "commits": 14,
+        "renderMs": 13.400000000256114,
+        "maxCommitMs": 3.400000000023283,
+        "rowRenders": 19,
+        "maxInteractionMs": 24,
+        "longTaskMs": 0
+      },
+      "sort": {
+        "commits": 3,
+        "renderMs": 2.5000000001164153,
+        "maxCommitMs": 2.5000000001164153,
+        "rowRenders": 19,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "select": {
+        "commits": 2,
+        "renderMs": 0.39999999990686774,
+        "maxCommitMs": 0.39999999990686774,
+        "rowRenders": 1,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "pin": {
+        "commits": 2,
+        "renderMs": 0.40000000002328306,
+        "maxCommitMs": 0.40000000002328306,
+        "rowRenders": 1,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "scroll": {
+        "commits": 22,
+        "renderMs": 13.099999999976717,
+        "maxCommitMs": 1,
+        "rowRenders": 294,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0,
+        "heapMb": 4.8
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 154.5,
+        "mountMs": 7.599999999976717,
+        "domNodes": 301,
+        "rowRenders": 38,
+        "longTaskMs": 0,
+        "heapMb": 5.3
+      },
+      "idle": {
+        "commits": 5,
+        "renderMs": 0.5,
+        "maxCommitMs": 0.2000000000698492,
+        "rowRenders": 0,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "typing": {
+        "commits": 14,
+        "renderMs": 11.999999999883585,
+        "maxCommitMs": 3.0999999998603016,
+        "rowRenders": 19,
+        "maxInteractionMs": 24,
+        "longTaskMs": 0
+      },
+      "sort": {
+        "commits": 2,
+        "renderMs": 2.200000000069849,
+        "maxCommitMs": 2.200000000069849,
+        "rowRenders": 19,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "select": {
+        "commits": 2,
+        "renderMs": 0.5,
+        "maxCommitMs": 0.39999999990686774,
+        "rowRenders": 1,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0
+      },
+      "pin": {
+        "commits": 2,
+        "renderMs": 0.5999999999767169,
+        "maxCommitMs": 0.5999999999767169,
+        "rowRenders": 1,
+        "maxInteractionMs": 16,
+        "longTaskMs": 0
+      },
+      "scroll": {
+        "commits": 22,
+        "renderMs": 15,
+        "maxCommitMs": 1.900000000023283,
+        "rowRenders": 294,
+        "maxInteractionMs": 0,
+        "longTaskMs": 0,
+        "heapMb": 5.7
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { SOURCE_LABELS } from '../model/constants';
 import type { SourceSummary } from '../model/types';
 import styles from './Observations.module.css';
@@ -7,7 +8,9 @@ type ObservationSummaryProps = {
 };
 
 /** One tile per data source: how many records are shown, their average need, critical ones. */
-export function ObservationSummary({ summary }: ObservationSummaryProps) {
+export const ObservationSummary = memo(function ObservationSummary({
+  summary,
+}: ObservationSummaryProps) {
   return (
     <div className={styles.summary}>
       {summary.map((item) => (
@@ -21,4 +24,4 @@ export function ObservationSummary({ summary }: ObservationSummaryProps) {
       ))}
     </div>
   );
-}
+});

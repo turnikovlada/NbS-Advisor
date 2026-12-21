@@ -3,15 +3,20 @@ import { AppLayout } from '@/app/layout/AppLayout';
 import { RequireAuth } from '@/features/auth';
 import { LoginPage } from '@/pages/LoginPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
-import { NotificationsPage } from '@/pages/NotificationsPage';
-import { ProfilePage } from '@/pages/ProfilePage';
-import { SettingsPage } from '@/pages/SettingsPage';
-import { InterventionsPage } from '@/pages/InterventionsPage';
-import { PrioritizationPage } from '@/pages/PrioritizationPage';
-import { DashboardPage } from '@/pages/DashboardPage';
-import { ObservationsPage } from '@/pages/ObservationsPage';
+import {
+  DashboardPage,
+  InterventionsPage,
+  NotificationsPage,
+  ObservationsPage,
+  PrioritizationPage,
+  ProfilePage,
+  SettingsPage,
+} from './lazyPages';
 
+// Optimized version: pages are React.lazy chunks. The <Suspense> for pages inside the app
+// shell is in AppLayout, so the sidebar and header stay on screen while a chunk loads.
 export const router = createBrowserRouter([
+  // The entry screen stays in the main bundle (see lazyPages.ts)
   { path: '/login', element: <LoginPage /> },
   {
     // Everything below requires a logged-in user
@@ -21,8 +26,6 @@ export const router = createBrowserRouter([
         path: '/',
         element: <AppLayout />,
         children: [
-          // Initial version (Assignment 2 baseline): every page is imported eagerly,
-          // so Recharts and all features are in the first bundle.
           { index: true, element: <DashboardPage /> },
           { path: 'interventions', element: <InterventionsPage /> },
           { path: 'prioritization', element: <PrioritizationPage /> },

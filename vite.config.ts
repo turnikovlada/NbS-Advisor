@@ -24,6 +24,26 @@ export default defineConfig(({ mode }) => {
         ...(mode === 'profile' ? { 'react-dom/client': 'react-dom/profiling' } : {}),
       },
     },
+    build: {
+      rolldownOptions: {
+        output: {
+          // Long-lived vendor chunks: they change only when a dependency is updated, so
+          // the browser keeps them cached between releases of the app code
+          codeSplitting: {
+            groups: [
+              {
+                name: 'vendor-react',
+                test: /node_modules[\\/](react|react-dom|scheduler|react-router|react-router-dom|@remix-run)[\\/]/,
+              },
+              {
+                name: 'vendor-redux',
+                test: /node_modules[\\/](@reduxjs|redux|react-redux|immer|reselect|redux-thunk)[\\/]/,
+              },
+            ],
+          },
+        },
+      },
+    },
     server: {
       port: 5173,
     },

@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import type { District } from '@/features/interventions';
 import { OBSERVATION_SOURCES, SOURCE_LABELS } from '../model/constants';
 import type { ObservationFilters } from '../model/types';
@@ -9,7 +10,11 @@ type ObservationToolbarProps = {
   onChange: (patch: Partial<ObservationFilters>) => void;
 };
 
-export function ObservationToolbar({ filters, districts, onChange }: ObservationToolbarProps) {
+export const ObservationToolbar = memo(function ObservationToolbar({
+  filters,
+  districts,
+  onChange,
+}: ObservationToolbarProps) {
   return (
     <>
       <label className={styles.field}>
@@ -60,4 +65,4 @@ export function ObservationToolbar({ filters, districts, onChange }: Observation
       </label>
     </>
   );
-}
+});

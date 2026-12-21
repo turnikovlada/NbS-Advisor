@@ -1,0 +1,404 @@
+{
+  "label": "initial",
+  "date": "2026-12-21T21:13:19.147Z",
+  "runs": 5,
+  "cpuThrottle": 1,
+  "bundle": [
+    {
+      "file": "index-DOjc1YSN.js",
+      "kb": 676.5,
+      "gzipKb": 200.3,
+      "initial": true
+    },
+    {
+      "file": "index-R4OY0iIU.css",
+      "kb": 18.6,
+      "gzipKb": 4,
+      "initial": true
+    }
+  ],
+  "bundleInitial": {
+    "kb": 695.1,
+    "gzipKb": 204.3
+  },
+  "lighthouse": {
+    "login": {
+      "score": 100,
+      "fcpMs": 379,
+      "lcpMs": 379,
+      "tbtMs": 0,
+      "speedIndexMs": 379,
+      "totalKb": 245.6,
+      "mainThreadMs": 116,
+      "bootupMs": 27,
+      "unusedJsKb": 148.9
+    },
+    "observations": {
+      "score": 59,
+      "fcpMs": 384,
+      "lcpMs": 895,
+      "tbtMs": 26233,
+      "speedIndexMs": 8332,
+      "totalKb": 358.7,
+      "mainThreadMs": 32353,
+      "bootupMs": 22197,
+      "unusedJsKb": 137.3
+    }
+  },
+  "scenarios": {
+    "load": {
+      "tableReadyMs": 980.4,
+      "mountMs": 419,
+      "domNodes": 50097,
+      "rowRenders": 25000,
+      "longTaskMs": 2383,
+      "heapMb": 47.5
+    },
+    "idle": {
+      "commits": 6,
+      "renderMs": 3191.1,
+      "maxCommitMs": 718,
+      "rowRenders": 30000,
+      "maxInteractionMs": 0,
+      "longTaskMs": 4383
+    },
+    "typing": {
+      "commits": 13,
+      "renderMs": 7141.4,
+      "maxCommitMs": 887.5,
+      "rowRenders": 16780,
+      "maxInteractionMs": 1504,
+      "longTaskMs": 8260
+    },
+    "sort": {
+      "commits": 3,
+      "renderMs": 1941.8,
+      "maxCommitMs": 708.8,
+      "rowRenders": 3000,
+      "maxInteractionMs": 0,
+      "longTaskMs": 2226
+    },
+    "select": {
+      "commits": 5,
+      "renderMs": 2548.5,
+      "maxCommitMs": 651.3,
+      "rowRenders": 5000,
+      "maxInteractionMs": 776,
+      "longTaskMs": 3156
+    },
+    "pin": {
+      "commits": 3,
+      "renderMs": 1897,
+      "maxCommitMs": 683.2,
+      "rowRenders": 3000,
+      "maxInteractionMs": 792,
+      "longTaskMs": 1584
+    },
+    "scroll": {
+      "commits": 5,
+      "renderMs": 2960,
+      "maxCommitMs": 662.5,
+      "rowRenders": 5000,
+      "maxInteractionMs": 0,
+      "longTaskMs": 3509,
+      "heapMb": 14.2
+    }
+  },
+  "rawRuns": [
+    {
+      "load": {
+        "tableReadyMs": 976.2000000003027,
+        "mountMs": 419.00000000023283,
+        "domNodes": 50097,
+        "rowRenders": 20000,
+        "longTaskMs": 2245,
+        "heapMb": 47.6
+      },
+      "idle": {
+        "commits": 5,
+        "renderMs": 3191.099999998347,
+        "maxCommitMs": 725.3999999999069,
+        "rowRenders": 25000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 3815
+      },
+      "typing": {
+        "commits": 15,
+        "renderMs": 9105.5999999973,
+        "maxCommitMs": 1210.999999998603,
+        "rowRenders": 30780,
+        "maxInteractionMs": 1504,
+        "longTaskMs": 11154
+      },
+      "sort": {
+        "commits": 4,
+        "renderMs": 2556.1000000010245,
+        "maxCommitMs": 708.8000000003958,
+        "rowRenders": 4000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 2320
+      },
+      "select": {
+        "commits": 4,
+        "renderMs": 2419.700000000652,
+        "maxCommitMs": 651.3000000003958,
+        "rowRenders": 4000,
+        "maxInteractionMs": 776,
+        "longTaskMs": 2155
+      },
+      "pin": {
+        "commits": 4,
+        "renderMs": 2541.0999999993946,
+        "maxCommitMs": 683.1999999993714,
+        "rowRenders": 4000,
+        "maxInteractionMs": 792,
+        "longTaskMs": 3118
+      },
+      "scroll": {
+        "commits": 9,
+        "renderMs": 6475.29999999993,
+        "maxCommitMs": 816.8999999994412,
+        "rowRenders": 9000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 7676,
+        "heapMb": 14.2
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 980.4000000000233,
+        "mountMs": 414.80000000004657,
+        "domNodes": 50097,
+        "rowRenders": 25000,
+        "longTaskMs": 2161,
+        "heapMb": 47.5
+      },
+      "idle": {
+        "commits": 6,
+        "renderMs": 2881.0999999988126,
+        "maxCommitMs": 562.0000000002328,
+        "rowRenders": 30000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 3405
+      },
+      "typing": {
+        "commits": 10,
+        "renderMs": 5775.799999999814,
+        "maxCommitMs": 801.300000000163,
+        "rowRenders": 13780,
+        "maxInteractionMs": 1704,
+        "longTaskMs": 6955
+      },
+      "sort": {
+        "commits": 3,
+        "renderMs": 1497.099999999511,
+        "maxCommitMs": 512.4000000001397,
+        "rowRenders": 3000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 2586
+      },
+      "select": {
+        "commits": 5,
+        "renderMs": 2469.599999999744,
+        "maxCommitMs": 542.4999999997672,
+        "rowRenders": 5000,
+        "maxInteractionMs": 616,
+        "longTaskMs": 2348
+      },
+      "pin": {
+        "commits": 3,
+        "renderMs": 1877.400000000489,
+        "maxCommitMs": 793.9999999998836,
+        "rowRenders": 3000,
+        "maxInteractionMs": 960,
+        "longTaskMs": 1584
+      },
+      "scroll": {
+        "commits": 6,
+        "renderMs": 3290.8999999981606,
+        "maxCommitMs": 596.8999999997905,
+        "rowRenders": 6000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 4011,
+        "heapMb": 14.2
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 1539.9999999997672,
+        "mountMs": 671.3999999999069,
+        "domNodes": 50097,
+        "rowRenders": 25000,
+        "longTaskMs": 3328,
+        "heapMb": 47.5
+      },
+      "idle": {
+        "commits": 4,
+        "renderMs": 3863.9000000021188,
+        "maxCommitMs": 1041.1999999993714,
+        "rowRenders": 20000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 5175
+      },
+      "typing": {
+        "commits": 14,
+        "renderMs": 9209.700000000186,
+        "maxCommitMs": 887.5000000004657,
+        "rowRenders": 25780,
+        "maxInteractionMs": 1776,
+        "longTaskMs": 11049
+      },
+      "sort": {
+        "commits": 3,
+        "renderMs": 1941.7999999994645,
+        "maxCommitMs": 765.0999999996275,
+        "rowRenders": 3000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 2042
+      },
+      "select": {
+        "commits": 4,
+        "renderMs": 2548.4999999998836,
+        "maxCommitMs": 734.399999999674,
+        "rowRenders": 4000,
+        "maxInteractionMs": 856,
+        "longTaskMs": 3371
+      },
+      "pin": {
+        "commits": 3,
+        "renderMs": 1801.899999999092,
+        "maxCommitMs": 613.9999999997672,
+        "rowRenders": 3000,
+        "maxInteractionMs": 704,
+        "longTaskMs": 1398
+      },
+      "scroll": {
+        "commits": 5,
+        "renderMs": 2959.999999999418,
+        "maxCommitMs": 662.4999999998836,
+        "rowRenders": 5000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 3509,
+        "heapMb": 14.2
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 1401.599999999511,
+        "mountMs": 596.3999999994412,
+        "domNodes": 50097,
+        "rowRenders": 25000,
+        "longTaskMs": 2838,
+        "heapMb": 47.5
+      },
+      "idle": {
+        "commits": 6,
+        "renderMs": 3483.299999998999,
+        "maxCommitMs": 717.9999999998836,
+        "rowRenders": 30000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 4383
+      },
+      "typing": {
+        "commits": 13,
+        "renderMs": 7141.400000000256,
+        "maxCommitMs": 843.0000000004657,
+        "rowRenders": 16780,
+        "maxInteractionMs": 1432,
+        "longTaskMs": 7863
+      },
+      "sort": {
+        "commits": 3,
+        "renderMs": 2047.2999999998137,
+        "maxCommitMs": 737.7999999996973,
+        "rowRenders": 3000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 2226
+      },
+      "select": {
+        "commits": 10,
+        "renderMs": 6527.800000000163,
+        "maxCommitMs": 756.9999999997672,
+        "rowRenders": 10000,
+        "maxInteractionMs": 584,
+        "longTaskMs": 7156
+      },
+      "pin": {
+        "commits": 4,
+        "renderMs": 1896.999999999418,
+        "maxCommitMs": 511.1999999997206,
+        "rowRenders": 4000,
+        "maxInteractionMs": 584,
+        "longTaskMs": 1721
+      },
+      "scroll": {
+        "commits": 1,
+        "renderMs": 486.6999999994878,
+        "maxCommitMs": 486.6999999994878,
+        "rowRenders": 1000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 581,
+        "heapMb": 14.2
+      }
+    },
+    {
+      "load": {
+        "tableReadyMs": 944.8000000005122,
+        "mountMs": 405.1000000005588,
+        "domNodes": 50097,
+        "rowRenders": 25000,
+        "longTaskMs": 2383,
+        "heapMb": 47.5
+      },
+      "idle": {
+        "commits": 6,
+        "renderMs": 3089.9000000006054,
+        "maxCommitMs": 714.0000000001164,
+        "rowRenders": 30000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 4681
+      },
+      "typing": {
+        "commits": 12,
+        "renderMs": 6840.400000000256,
+        "maxCommitMs": 907.0000000004657,
+        "rowRenders": 15780,
+        "maxInteractionMs": 1384,
+        "longTaskMs": 8260
+      },
+      "sort": {
+        "commits": 2,
+        "renderMs": 1137.0999999993946,
+        "maxCommitMs": 597.5999999996275,
+        "rowRenders": 2000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 1372
+      },
+      "select": {
+        "commits": 5,
+        "renderMs": 2581.20000000007,
+        "maxCommitMs": 646.8000000005122,
+        "rowRenders": 5000,
+        "maxInteractionMs": 784,
+        "longTaskMs": 3156
+      },
+      "pin": {
+        "commits": 2,
+        "renderMs": 2052.4999999998836,
+        "maxCommitMs": 1136.5,
+        "rowRenders": 2000,
+        "maxInteractionMs": 952,
+        "longTaskMs": 1101
+      },
+      "scroll": {
+        "commits": 4,
+        "renderMs": 2194.1000000010245,
+        "maxCommitMs": 733.3000000000466,
+        "rowRenders": 4000,
+        "maxInteractionMs": 0,
+        "longTaskMs": 3199,
+        "heapMb": 14.2
+      }
+    }
+  ]
+}
