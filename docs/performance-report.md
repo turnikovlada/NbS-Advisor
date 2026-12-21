@@ -87,6 +87,12 @@ record, and type in the search box.
 ![Render time](performance/chart-render.png)
 ![Bundle, DOM, heap](performance/chart-load.png)
 
+### React DevTools Profiler (development builds, same actions in both versions)
+
+![v1-initial: 47 commits, a clock tick re-renders ObservationExplorerContainer for 1.2 s](performance/devtools-profiler-initial.png)
+![v1-initial: the container re-renders every 1.5–2 s](performance/devtools-profiler-initial-container.png)
+![v2-optimized: 18 commits, a clock tick renders only LastUpdated in 0.2 ms](performance/devtools-profiler-optimized.png)
+
 Raw data: `perf-results/initial/results.json`, `perf-results/optimized/results.json`.
 Environment: headless Chrome, 4-core cloud container, no CPU throttling, json-server without
 delay, production builds served by `vite preview`.
