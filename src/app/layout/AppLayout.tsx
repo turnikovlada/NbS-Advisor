@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { to: '/', label: 'Dashboard' },
   { to: '/interventions', label: 'Interventions' },
   { to: '/prioritization', label: 'Prioritization' },
+  { to: '/observations', label: 'Urban data' },
   { to: '/notifications', label: 'Notifications' },
   { to: '/profile', label: 'Profile' },
   { to: '/settings', label: 'Settings' },

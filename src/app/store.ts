@@ -3,6 +3,7 @@ import { authReducer, logout, preloadAuthState } from '@/features/auth';
 import { notificationsReducer } from '@/features/notifications';
 import { settingsReducer } from '@/features/settings';
 import { interventionsReducer } from '@/features/interventions';
+import { observationsReducer } from '@/features/observations';
 
 // Feature reducers are registered here, one key per feature.
 // (dashboard and prioritization have no reducer: they derive everything from `interventions`)
@@ -11,6 +12,7 @@ const appReducer = combineReducers({
   interventions: interventionsReducer,
   notifications: notificationsReducer,
   settings: settingsReducer,
+  observations: observationsReducer,
 });
 
 type AppState = ReturnType<typeof appReducer>;
