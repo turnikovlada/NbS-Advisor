@@ -23,7 +23,15 @@ const args = process.argv.slice(2);
 const label = args[args.indexOf('--label') + 1] ?? 'run';
 const RUNS = Number(process.env.RUNS ?? 5);
 const CPU_THROTTLE = Number(process.env.CPU_THROTTLE ?? 1);
-const CHROME = process.env.CHROME_PATH ?? '/usr/bin/google-chrome';
+// Chrome location per OS; override with CHROME_PATH=... if it is installed elsewhere
+const CHROME =
+  process.env.CHROME_PATH ??
+  {
+    win32: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    darwin: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  }[process.platform] ??
+  '/usr/bin/google-chrome';
+const IS_WINDOWS = process.platform === 'win32';
 const OUT = join('perf-results', label);
 mkdirSync(OUT, { recursive: true });
 
@@ -41,7 +49,12 @@ const median = (values) => {
 const round = (value, digits = 1) => Number(value.toFixed(digits));
 
 function start(command, commandArgs, readyText) {
-  const child = spawn(command, commandArgs, { stdio: ['ignore', 'pipe', 'pipe'], detached: true });
+  // Windows needs a shell to run npx.cmd; elsewhere a detached group lets us stop the tree
+  const child = spawn(command, commandArgs, {
+    stdio: ['ignore', 'pipe', 'pipe'],
+    detached: !IS_WINDOWS,
+    shell: IS_WINDOWS,
+  });
   return new Promise((resolve, reject) => {
     const onData = (chunk) => {
       if (chunk.toString().includes(readyText)) resolve(child);
@@ -50,6 +63,11 @@ function start(command, commandArgs, readyText) {
     child.stderr.on('data', onData);
     child.on('exit', (code) => reject(new Error(`${command} exited with ${code}`)));
   });
+}
+
+function stop(child) {
+  if (IS_WINDOWS) spawn('taskkill', ['/pid', String(child.pid), '/T', '/F']);
+  else process.kill(-child.pid);
 }
 
 function bundleSizes(dir) {
@@ -315,5 +333,5 @@ try {
   }
 } finally {
   await browser.close();
-  for (const child of [api, web, webProfile]) process.kill(-child.pid);
+  for (const child of [api, web, webProfile]) stop(child);
 }

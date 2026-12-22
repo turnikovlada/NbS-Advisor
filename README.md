@@ -45,6 +45,9 @@ npm run build:profile  # production build with React Profiler timings
 npm run perf -- --label optimized   # repeatable measurements (see the report)
 ```
 
+`npm run perf` needs Google Chrome. It is found in the standard place on Windows, macOS and
+Linux; otherwise set `CHROME_PATH` to `chrome.exe`.
+
 ## Tech stack
 
 - Vite + React 18 + TypeScript (`strict`)

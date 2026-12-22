@@ -2,15 +2,15 @@ import { memo } from 'react';
 import type { SortKey, SortState } from '../model/types';
 import styles from './Observations.module.css';
 
-const COLUMNS: { label: string; key?: SortKey }[] = [
+const COLUMNS: { label: string; key?: SortKey; align?: 'numeric' | 'centered' }[] = [
   { label: 'ID' },
   { label: 'Recorded', key: 'recordedAt' },
   { label: 'District', key: 'districtName' },
   { label: 'Source', key: 'source' },
   { label: 'Station' },
-  { label: 'Value', key: 'value' },
+  { label: 'Value', key: 'value', align: 'numeric' },
   { label: 'Quality' },
-  { label: 'Need', key: 'need' },
+  { label: 'Need', key: 'need', align: 'centered' },
   { label: '' },
 ];
 
@@ -27,7 +27,11 @@ export const ObservationTableHeader = memo(function ObservationTableHeader({
     <div className={styles.headerRow} role="row">
       {COLUMNS.map((column, index) =>
         column.key ? (
-          <span key={column.label} role="columnheader">
+          <span
+            key={column.label}
+            role="columnheader"
+            className={column.align ? styles[column.align] : undefined}
+          >
             <button
               type="button"
               className={styles.sortButton}

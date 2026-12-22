@@ -56,27 +56,43 @@ export const ObservationRow = memo(function ObservationRow({
       aria-selected={isSelected}
       onClick={() => onSelect(row.id)}
     >
-      <span className={styles.cell}>#{row.id}</span>
-      <span className={styles.cell}>{formatRecordedAt(row.recordedAt)}</span>
-      <span className={styles.cell}>{row.districtName}</span>
-      <span className={styles.cell}>{SOURCE_LABELS[row.source]}</span>
-      <span className={styles.cell}>{row.stationCode}</span>
-      <span className={`${styles.cell} ${styles.numeric}`}>
+      <span role="cell" className={styles.cell}>
+        #{row.id}
+      </span>
+      <span role="cell" className={styles.cell}>
+        {formatRecordedAt(row.recordedAt)}
+      </span>
+      <span role="cell" className={styles.cell}>
+        {row.districtName}
+      </span>
+      <span role="cell" className={styles.cell}>
+        {SOURCE_LABELS[row.source]}
+      </span>
+      <span role="cell" className={styles.cell}>
+        {row.stationCode}
+      </span>
+      <span role="cell" className={`${styles.cell} ${styles.numeric}`}>
         {row.value} {row.unit}
       </span>
-      <span className={styles.cell}>{QUALITY_LABELS[row.quality]}</span>
-      <span className={`${styles.need} ${styles[needLevel(row.need)]}`}>{row.need}</span>
-      <button
-        type="button"
-        className={isPinned ? `${styles.pinButton} ${styles.pinned}` : styles.pinButton}
-        aria-pressed={isPinned}
-        onClick={(event) => {
-          event.stopPropagation();
-          onTogglePin(row.id);
-        }}
-      >
-        {isPinned ? 'Pinned' : 'Pin'}
-      </button>
+      <span role="cell" className={styles.cell}>
+        {QUALITY_LABELS[row.quality]}
+      </span>
+      <span role="cell" className={`${styles.need} ${styles[needLevel(row.need)]}`}>
+        {row.need}
+      </span>
+      <span role="cell">
+        <button
+          type="button"
+          className={isPinned ? `${styles.pinButton} ${styles.pinned}` : styles.pinButton}
+          aria-pressed={isPinned}
+          onClick={(event) => {
+            event.stopPropagation();
+            onTogglePin(row.id);
+          }}
+        >
+          {isPinned ? 'Pinned' : 'Pin'}
+        </button>
+      </span>
     </div>
   );
 }, arePropsEqual);
